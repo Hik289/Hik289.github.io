@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it using the metadata below.
+title: 'Xinyuan Song: Personal Website'
+type: software
+authors:
+- given-names: Xinyuan
+  family-names: Song
+repository-code: https://github.com/Hik289/Hik289.github.io
+url: https://hik289.github.io
