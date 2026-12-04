@@ -22,6 +22,7 @@ Before Emory, I pursued Ph.D. studies in Computer Science at the [University of 
   <li><strong>Theory, Statistical Machine Learning, and Optimization</strong> &mdash; generalization, nonconvex landscapes, and principled learning algorithms</li>
   <li><strong>Model Optimization</strong> &mdash; neural networks, LLM architecture design, pre-training, and post-training</li>
   <li><strong>Semi-Supervised Learning and AI Agents</strong> &mdash; learning with limited labels and building reliable agents with world models and memory</li>
+  <li><strong>AI for Software Engineering</strong> &mdash; reliable coding agents that learn reusable skills, use memory, and recover when plans fail</li>
 </ul>
 
 My long-term goal is to develop principled and practical learning systems that remain efficient, reliable, and understandable under real-world constraints.
