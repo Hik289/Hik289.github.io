@@ -76,6 +76,8 @@ author_profile: true
 <script>
 (() => {
   const codeLinks = {
+    "ISO: An RLVR-Native Optimization Stack": "https://github.com/zhuhanqing/ISO",
+    "Network World Models as Environments for Algorithm Design on Complex Systems": "https://github.com/RishabSA/NetworkWorldModel",
     "Demystifying the Roles of LLM Layers in Retrieval, Knowledge, and Reasoning": "https://github.com/Hik289/llm-layer-importance",
     "When Does Sparsity Mitigate the Curse of Depth in LLMs": "https://github.com/pUmpKin-Co/SparsityAndCoD",
     "The Curse of Depth in Large Language Models": "https://github.com/Hik289/layernorm-scaling",
@@ -215,6 +217,21 @@ author_profile: true
 
 <div class="publication-list">
   <article class="publication-item">
+    <div class="publication-meta"><span>ICLR</span><time>2027</time></div>
+    <h3><a href="https://arxiv.org/abs/2602.11965">Parameter-Efficient Temporal Domain Generalization</a></h3>
+    <p>Zekun Cai, <strong>Xinyuan Song</strong>, Yiheng Yao, Xuan Song, Ryosuke Shibasaki, and Liang Zhao.</p>
+  </article>
+  <article class="publication-item">
+    <div class="publication-meta"><span>ICLR</span><time>2027</time></div>
+    <h3><a href="https://arxiv.org/abs/2607.19331">ISO: An RLVR-Native Optimization Stack</a></h3>
+    <p>Hanqing Zhu<sup>*</sup>, Wenyan Cong<sup>*</sup>, Zhizhou Sha, Sagnik Mukherjee, <strong>Xinyuan Song</strong>, David Gonz&aacute;lez-Mart&iacute;nez, Xiaoxia Wu, Yuandong Tian, Shiwei Liu, David Z. Pan, and Zhangyang &ldquo;Atlas&rdquo; Wang.</p>
+  </article>
+  <article class="publication-item">
+    <div class="publication-meta"><span>ICLR</span><time>2027</time></div>
+    <h3><a href="https://arxiv.org/abs/2610.01048">Network World Models as Environments for Algorithm Design on Complex Systems</a></h3>
+    <p>Rishab Alagharu, Hongji Pu, Zeeshan Memon, <strong>Xinyuan Song</strong>, Yuntong Hu, and Liang Zhao.</p>
+  </article>
+  <article class="publication-item">
     <div class="publication-meta"><span>ACM Computing Surveys</span><time>2026</time></div>
     <h3><a href="https://dl.acm.org/doi/full/10.1145/3845797">Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models</a></h3>
     <p>Guangji Bai, Zheng Chai, Chen Ling, Shiyu Wang, Jiaying Lu, Nan Zhang, Tingwei Shi, Ziyang Yu, Mengdan Zhu, Yifei Zhang, <strong>Xinyuan Song</strong>, Carl Yang, Yue Cheng, and Liang Zhao.</p>
@@ -273,11 +290,6 @@ author_profile: true
     <div class="publication-meta"><span>ICASSP</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2409.00872">Self-evolving Agents with Reflective and Memory-Augmented Abilities</a></h3>
     <p>Xuechen Liang, Yangfan He, Yinghui Xia, <strong>Xinyuan Song</strong>, Jianhui Wang, Meiling Tao, Li Sun, Xinhang Yuan, Jiayi Su, Keqin Li, Jiaqi Chen, Jinsong Yang, Siyuan Chen, and Tianyu Shi.</p>
-  </article>
-  <article class="publication-item">
-    <div class="publication-meta"><span>ICLR CAO Workshop</span><time>2026</time></div>
-    <h3><a href="https://arxiv.org/abs/2602.11965">Manifold-Aware Temporal Domain Generalization for Large Language Models</a></h3>
-    <p>Yiheng Yao, Zekun Cai, <strong>Xinyuan Song</strong>, Hiroki Hill Kobayashi, Xuan Song, Ryosuke Shibasaki, and Liang Zhao.</p>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>ICLR LLM Reasoning Workshop</span><time>2026</time></div>
