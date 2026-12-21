@@ -75,6 +75,7 @@ author_profile: true
 
 <script>
 (() => {
+  {% if site.show_github_buttons %}
   const codeLinks = {
     "ISO: An RLVR-Native Optimization Stack": "https://github.com/zhuhanqing/ISO",
     "Network World Models as Environments for Algorithm Design on Complex Systems": "https://github.com/RishabSA/NetworkWorldModel",
@@ -102,6 +103,7 @@ author_profile: true
     "Structured Risk Model": "https://github.com/Hik289/structural-risk-adjustments",
     "Matrix Sensing with Kernel Optimal Loss: Robustness and Optimization Landscape": "https://github.com/Hik289/Hik289.github.io/blob/main/files/code/matrix-sensing/matrix_sensing.py"
   };
+  {% endif %}
 
   const pdfOverrides = {
     "Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models": "https://dl.acm.org/doi/pdf/10.1145/3845797",
@@ -162,13 +164,17 @@ author_profile: true
     const venue = item.querySelector(".publication-meta span")?.textContent.trim() || "Preprint";
     const year = item.querySelector(".publication-meta time")?.textContent.trim() || "";
     const pdfUrl = paperPdf(title, paperUrl);
+    {% if site.show_github_buttons %}
     const codeUrl = codeLinks[title] || "";
+    {% endif %}
 
     const actions = document.createElement("div");
     actions.className = "publication-actions";
     actions.innerHTML = [
       makeLink("PDF", "fas fa-file-pdf", pdfUrl),
+      {% if site.show_github_buttons %}
       makeLink("GitHub", "fab fa-github", codeUrl),
+      {% endif %}
       `<button class="publication-action bibtex-action" type="button">${icon("fas fa-quote-right")}BibTeX</button>`
     ].filter(Boolean).join("");
 
