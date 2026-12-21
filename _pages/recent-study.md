@@ -28,7 +28,7 @@ author_profile: true
     <div class="publication-meta"><span>arXiv 2610.12958</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2610.12958">Emo-BPO: Emotion Bidirectional Preference Optimization for Diffusion-based Emotional TTS</a></h3>
     <p>Jiacheng Shi, Hongfei Du, <strong>Xinyuan Song</strong>, Y. Alicia Hong, Yanfu Zhang, and Ye Gao.</p>
-    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2610.12958"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a><span class="publication-action is-disabled" aria-disabled="true" title="Code is not publicly available yet"><i class="fab fa-github" aria-hidden="true"></i>Code</span><a class="publication-action" href="https://arxiv.org/bibtex/2610.12958"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
+    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2610.12958"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% if site.show_github_buttons %}<span class="publication-action is-disabled" aria-disabled="true" title="Code is not publicly available yet"><i class="fab fa-github" aria-hidden="true"></i>Code</span>{% endif %}<a class="publication-action" href="https://arxiv.org/bibtex/2610.12958"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>arXiv 2608.22137</span><time>2026</time></div>
@@ -52,13 +52,7 @@ author_profile: true
     <div class="publication-meta"><span>arXiv 2609.17419</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2609.17419">World Model Science: Self-Organized Criticality, Weak Chaos, and Metastable Belief Dynamics in Long-Horizon LLM Agents</a></h3>
     <p><strong>Xinyuan Song</strong> and Zekun Cai.</p>
-    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2609.17419"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a><span class="publication-action is-disabled" aria-disabled="true" title="Code is not publicly available yet"><i class="fab fa-github" aria-hidden="true"></i>Code</span><a class="publication-action" href="https://arxiv.org/bibtex/2609.17419"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
-  </article>
-  <article class="publication-item">
-    <div class="publication-meta"><span>arXiv 2610.00010</span><time>2026</time></div>
-    <h3><a href="https://arxiv.org/abs/2610.00010">Heavy-Tailed Memory Traces in Long-Horizon Language Agents</a></h3>
-    <p><strong>Xinyuan Song</strong> and Zekun Cai.</p>
-    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2610.00010"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% if site.show_github_buttons %}<a class="publication-action" href="https://github.com/Hik289/world-model-self-organized-criticality"><i class="fab fa-github" aria-hidden="true"></i>Code</a>{% endif %}<a class="publication-action" href="https://arxiv.org/bibtex/2610.00010"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
+    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2609.17419"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% if site.show_github_buttons %}<span class="publication-action is-disabled" aria-disabled="true" title="Code is not publicly available yet"><i class="fab fa-github" aria-hidden="true"></i>Code</span>{% endif %}<a class="publication-action" href="https://arxiv.org/bibtex/2609.17419"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>arXiv 2607.04528</span><time>2026</time></div>

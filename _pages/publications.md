@@ -31,6 +31,11 @@ author_profile: true
     <h3><a href="https://openreview.net/forum?id=trYJ2pwR0G">When Does Sparsity Mitigate the Curse of Depth in LLMs</a></h3>
     <p>Dilxat Muhtar<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Sebastian Pokutta, Max Zimmer, Nico Pelleriti, Thomas Hofmann, and Shiwei Liu.</p>
   </article>
+  <article class="publication-item" data-pdf-label="PDF (preprint)">
+    <div class="publication-meta"><span>AAMAS Findings</span><time>2027</time></div>
+    <h3><a href="https://openreview.net/forum?id=X8kHAxgM6G">Heavy-Tailed Memory Traces in Long-Horizon Language Agents</a></h3>
+    <p><strong>Xinyuan Song</strong>, Hongyang He, and Zekun Cai.</p>
+  </article>
   <article class="publication-item">
     <div class="publication-meta"><span>ICASSP</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2510.02091">Demystifying the Roles of LLM Layers in Retrieval, Knowledge, and Reasoning</a></h3>
@@ -77,6 +82,7 @@ author_profile: true
 (() => {
   {% if site.show_github_buttons %}
   const codeLinks = {
+    "Heavy-Tailed Memory Traces in Long-Horizon Language Agents": "https://github.com/Hik289/world-model-self-organized-criticality",
     "ISO: An RLVR-Native Optimization Stack": "https://github.com/zhuhanqing/ISO",
     "Network World Models as Environments for Algorithm Design on Complex Systems": "https://github.com/RishabSA/NetworkWorldModel",
     "Demystifying the Roles of LLM Layers in Retrieval, Knowledge, and Reasoning": "https://github.com/Hik289/llm-layer-importance",
@@ -106,6 +112,7 @@ author_profile: true
   {% endif %}
 
   const pdfOverrides = {
+    "Heavy-Tailed Memory Traces in Long-Horizon Language Agents": "https://arxiv.org/pdf/2610.00010",
     "Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models": "https://dl.acm.org/doi/pdf/10.1145/3845797",
     "A 19-layer convolutional neural network for accurate COVID-19 detection in chest X-ray images: comparative analysis with pretrained networks": "https://www.nature.com/articles/s41598-026-49315-3.pdf",
     "Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training": "https://dl.acm.org/doi/pdf/10.1145/3767308.3836240",
@@ -171,7 +178,7 @@ author_profile: true
     const actions = document.createElement("div");
     actions.className = "publication-actions";
     actions.innerHTML = [
-      makeLink("PDF", "fas fa-file-pdf", pdfUrl),
+      makeLink(item.dataset.pdfLabel || "PDF", "fas fa-file-pdf", pdfUrl),
       {% if site.show_github_buttons %}
       makeLink("GitHub", "fab fa-github", codeUrl),
       {% endif %}
