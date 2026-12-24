@@ -17,16 +17,6 @@ author_profile: true
     <p>Wenfang Sun<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Pengxiang Li, Lu Yin, Yefeng Zheng, and Shiwei Liu.</p>
   </article>
   <article class="publication-item">
-    <div class="publication-meta"><span>NeurIPS</span><time>2025</time></div>
-    <h3><a href="https://arxiv.org/abs/2509.21526">TRiCo: Triadic Game-Theoretic Co-Training for Robust Semi-Supervised Learning</a></h3>
-    <p>Hongyang He<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Yangfan He, Zeyu Zhang, Yanshu Li<sup>*</sup>, Haochen You, Lifan Sun, and Wenqiao Zhang.</p>
-  </article>
-  <article class="publication-item">
-    <div class="publication-meta"><span>ICML</span><time>2026</time></div>
-    <h3><a href="https://icml.cc/virtual/2026/poster/61592">Newton-Coupled Dual-Teacher Semi-Supervised Learning Framework</a></h3>
-    <p>Hongyang He<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Yan Zhong, Daizong Liu, Xuanyu Liu, and Victor Sanchez.</p>
-  </article>
-  <article class="publication-item">
     <div class="publication-meta"><span>ICML</span><time>2026</time></div>
     <h3><a href="https://openreview.net/forum?id=trYJ2pwR0G">When Does Sparsity Mitigate the Curse of Depth in LLMs</a></h3>
     <p>Dilxat Muhtar<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Sebastian Pokutta, Max Zimmer, Nico Pelleriti, Thomas Hofmann, and Shiwei Liu.</p>
@@ -47,11 +37,6 @@ author_profile: true
     <p><strong>Xinyuan Song</strong>, Yangfan He, Sida Li, Jianhui Wang, Hongyang He, Xinhang Yuan, Ruoyu Wang, Jiaqi Chen, Keqin Li, Kuan Lu, Menghao Huo, Binxu Li, and Pei Liu.</p>
   </article>
   <article class="publication-item">
-    <div class="publication-meta"><span>ACL Findings</span><time>2026</time></div>
-    <h3><a href="https://aclanthology.org/2026.findings-acl.579/">P-QuASAR: A Unified Probabilistic Framework for Holistic Patent Quality Assessment and Refinement</a></h3>
-    <p><strong>Xinyuan Song</strong>, Ziyi Ni, Fred Yang, Bo Zhang, Yiming Yan, Yijin Wang, and Jane Zhang.</p>
-  </article>
-  <article class="publication-item">
     <div class="publication-meta"><span>Scientific Reports</span><time>2026</time></div>
     <h3><a href="https://www.nature.com/articles/s41598-026-49315-3">A 19-layer convolutional neural network for accurate COVID-19 detection in chest X-ray images: comparative analysis with pretrained networks</a></h3>
     <p><strong>Xinyuan Song</strong>.</p>
@@ -60,11 +45,6 @@ author_profile: true
     <div class="publication-meta"><span>CPAL</span><time>2026</time></div>
     <h3><a href="https://wrap.warwick.ac.uk/id/eprint/196246/">Token-Aware Representation Augmentation for Fine-Grained Semi-Supervised Learning</a></h3>
     <p>Hongyang He<sup>*</sup>, Yan Zhong<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Daizong Liu, and Victor Sanchez.</p>
-  </article>
-  <article class="publication-item">
-    <div class="publication-meta"><span>ECCV</span><time>2026</time></div>
-    <h3><a href="https://arxiv.org/pdf/2608.20710">Geometric Regularization for Long-Tailed Semi-Supervised Learning via Gaussian Feature Bridges</a></h3>
-    <p>Hongyang He<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Yan Zhong, Daizong Liu, Yanbin Li, Yangfan He, and Wenqiao Zhang.</p>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>ACM Multimedia</span><time>2025</time></div>
@@ -113,12 +93,9 @@ author_profile: true
 
   const pdfOverrides = {
     "Heavy-Tailed Memory Traces in Long-Horizon Language Agents": "https://arxiv.org/pdf/2610.00010",
-    "Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models": "https://dl.acm.org/doi/pdf/10.1145/3845797",
     "A 19-layer convolutional neural network for accurate COVID-19 detection in chest X-ray images: comparative analysis with pretrained networks": "https://www.nature.com/articles/s41598-026-49315-3.pdf",
     "Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training": "https://dl.acm.org/doi/pdf/10.1145/3767308.3836240",
     "Harder the Task, Sparser the Representation: Sparsity as a Learning Signature of Capability in LLMs": "https://arxiv.org/pdf/2603.03415",
-    "P-QuASAR: A Unified Probabilistic Framework for Holistic Patent Quality Assessment and Refinement": "https://aclanthology.org/2026.findings-acl.579.pdf",
-    "Newton-Coupled Dual-Teacher Semi-Supervised Learning Framework": "https://openreview.net/attachment?id=oaYX7VEBcq&name=originally_submitted_PDF",
     "Token-Aware Representation Augmentation for Fine-Grained Semi-Supervised Learning": "https://raw.githubusercontent.com/mlresearch/v328/main/assets/he26b/he26b.pdf",
     "EffectCodec: Emotion-Preserving Neural Speech Codec for Expressive Speech Modeling": "https://arxiv.org/pdf/2605.11098",
     "Beyond Data Augmentation: Energy-Based Kuramoto Neurons for Semi-Supervised Learning": "https://wrap.warwick.ac.uk/id/eprint/199640/",
@@ -243,11 +220,6 @@ author_profile: true
     <div class="publication-meta"><span>ICLR</span><time>2027</time></div>
     <h3><a href="https://arxiv.org/abs/2610.01048">Network World Models as Environments for Algorithm Design on Complex Systems</a></h3>
     <p>Rishab Alagharu, Hongji Pu, Zeeshan Memon, <strong>Xinyuan Song</strong>, Yuntong Hu, and Liang Zhao.</p>
-  </article>
-  <article class="publication-item">
-    <div class="publication-meta"><span>ACM Computing Surveys</span><time>2026</time></div>
-    <h3><a href="https://dl.acm.org/doi/full/10.1145/3845797">Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models</a></h3>
-    <p>Guangji Bai, Zheng Chai, Chen Ling, Shiyu Wang, Jiaying Lu, Nan Zhang, Tingwei Shi, Ziyang Yu, Mengdan Zhu, Yifei Zhang, <strong>Xinyuan Song</strong>, Carl Yang, Yue Cheng, and Liang Zhao.</p>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>IEEE TMI</span><time>2026</time></div>

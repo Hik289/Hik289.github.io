@@ -25,12 +25,6 @@ author_profile: true
     <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2610.36188"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% if site.show_github_buttons %}<a class="publication-action" href="https://github.com/Hik289/skill-dreaming"><i class="fab fa-github" aria-hidden="true"></i>Code</a>{% endif %}<a class="publication-action" href="https://arxiv.org/bibtex/2610.36188"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
   </article>
   <article class="publication-item">
-    <div class="publication-meta"><span>arXiv 2610.12958</span><time>2026</time></div>
-    <h3><a href="https://arxiv.org/abs/2610.12958">Emo-BPO: Emotion Bidirectional Preference Optimization for Diffusion-based Emotional TTS</a></h3>
-    <p>Jiacheng Shi, Hongfei Du, <strong>Xinyuan Song</strong>, Y. Alicia Hong, Yanfu Zhang, and Ye Gao.</p>
-    <div class="publication-actions"><a class="publication-action" href="https://arxiv.org/pdf/2610.12958"><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF</a>{% if site.show_github_buttons %}<span class="publication-action is-disabled" aria-disabled="true" title="Code is not publicly available yet"><i class="fab fa-github" aria-hidden="true"></i>Code</span>{% endif %}<a class="publication-action" href="https://arxiv.org/bibtex/2610.12958"><i class="fas fa-quote-right" aria-hidden="true"></i>BibTeX</a></div>
-  </article>
-  <article class="publication-item">
     <div class="publication-meta"><span>arXiv 2608.22137</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2608.22137">MegaMem: A Retrieval Solution for Ultra-Large Context Windows</a></h3>
     <p><strong>Xinyuan Song</strong>, Bowen Zhu, Hasibul Haque, and Liang Zhao.</p>
