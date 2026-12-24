@@ -22,7 +22,7 @@ author_profile: true
     <p>Dilxat Muhtar<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Sebastian Pokutta, Max Zimmer, Nico Pelleriti, Thomas Hofmann, and Shiwei Liu.</p>
   </article>
   <article class="publication-item">
-    <div class="publication-meta"><span>AAMAS Findings</span><time>2027</time></div>
+    <div class="publication-meta"><span>AAMAS</span><time>2027</time></div>
     <h3><a href="https://arxiv.org/abs/2610.00010">Heavy-Tailed Memory Traces in Long-Horizon Language Agents</a></h3>
     <p><strong>Xinyuan Song</strong> and Zekun Cai.</p>
   </article>
@@ -236,7 +236,7 @@ author_profile: true
     <p>Zeeshan Memon, Mingke Tian, <strong>Xinyuan Song</strong>, Hongwei Jin, Kibaek Kim, and Liang Zhao.</p>
   </article>
   <article class="publication-item">
-    <div class="publication-meta"><span>ACL Findings</span><time>2026</time></div>
+    <div class="publication-meta"><span>ACL</span><time>2026</time></div>
     <h3><a href="https://arxiv.org/abs/2605.11098">EffectCodec: Emotion-Preserving Neural Speech Codec for Expressive Speech Modeling</a></h3>
     <p>Jiacheng Shi, Hongfei Du, <strong>Xinyuan Song</strong>, Y. Alicia Hong, Yanfu Zhang, and Ashley Gao.</p>
   </article>
