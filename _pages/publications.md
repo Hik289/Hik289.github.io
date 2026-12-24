@@ -21,10 +21,10 @@ author_profile: true
     <h3><a href="https://openreview.net/forum?id=trYJ2pwR0G">When Does Sparsity Mitigate the Curse of Depth in LLMs</a></h3>
     <p>Dilxat Muhtar<sup>*</sup>, <strong>Xinyuan Song</strong><sup>*</sup>, Sebastian Pokutta, Max Zimmer, Nico Pelleriti, Thomas Hofmann, and Shiwei Liu.</p>
   </article>
-  <article class="publication-item" data-pdf-label="PDF (preprint)">
+  <article class="publication-item">
     <div class="publication-meta"><span>AAMAS Findings</span><time>2027</time></div>
-    <h3><a href="https://openreview.net/forum?id=X8kHAxgM6G">Heavy-Tailed Memory Traces in Long-Horizon Language Agents</a></h3>
-    <p><strong>Xinyuan Song</strong>, Hongyang He, and Zekun Cai.</p>
+    <h3><a href="https://arxiv.org/abs/2610.00010">Heavy-Tailed Memory Traces in Long-Horizon Language Agents</a></h3>
+    <p><strong>Xinyuan Song</strong> and Zekun Cai.</p>
   </article>
   <article class="publication-item">
     <div class="publication-meta"><span>ICASSP</span><time>2026</time></div>
@@ -92,7 +92,6 @@ author_profile: true
   {% endif %}
 
   const pdfOverrides = {
-    "Heavy-Tailed Memory Traces in Long-Horizon Language Agents": "https://arxiv.org/pdf/2610.00010",
     "A 19-layer convolutional neural network for accurate COVID-19 detection in chest X-ray images: comparative analysis with pretrained networks": "https://www.nature.com/articles/s41598-026-49315-3.pdf",
     "Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training": "https://dl.acm.org/doi/pdf/10.1145/3767308.3836240",
     "Harder the Task, Sparser the Representation: Sparsity as a Learning Signature of Capability in LLMs": "https://arxiv.org/pdf/2603.03415",
@@ -155,7 +154,7 @@ author_profile: true
     const actions = document.createElement("div");
     actions.className = "publication-actions";
     actions.innerHTML = [
-      makeLink(item.dataset.pdfLabel || "PDF", "fas fa-file-pdf", pdfUrl),
+      makeLink("PDF", "fas fa-file-pdf", pdfUrl),
       {% if site.show_github_buttons %}
       makeLink("GitHub", "fab fa-github", codeUrl),
       {% endif %}
